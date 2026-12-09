@@ -1,11 +1,11 @@
-document.getElemantById("submit").addEventListener("click", ()=> {
-let grade =document.getElementById("gradeInput").values
-let total = document.getElementById("totalInput").value
 
-if(grade = 3/4 * total){
-    document.getElementById("result").innerHTML = "you passed"
-} else {
-    document.getElementById("result").innerHTML = "you failed"
-}
-}
-)
+document.getElementById("submit").addEventListener("click", () =>{
+ let grade = document.getElementById("gradeInput").value;
+ let total = 100;
+ 
+ if (grade >= 3/4 * total) {
+     document.getElementById("result").innerHTML = "Student has passed.";
+ } else {
+     document.getElementById("result").innerHTML = "Student has failed.";
+ }
+})
